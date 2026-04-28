@@ -90,6 +90,7 @@
 - [Google GKE](https://cloud.google.com/kubernetes-engine) - Managed Kubernetes on Google Cloud with Autopilot mode.
 - [Azure AKS](https://azure.microsoft.com/en-us/products/kubernetes-service/) - Managed Kubernetes on Azure.
 - [Rancher](https://www.rancher.com/) - Multi-cluster Kubernetes management platform. Unified UI for fleet management.
+- [KubeStellar Console](https://github.com/kubestellar/console) - Open-source web UI for multi-cluster Kubernetes management. AI-assisted operations, real-time dashboards, and unified control plane across hybrid and edge clusters.
 
 ## Service Mesh
 
