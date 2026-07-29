@@ -179,6 +179,7 @@
 
 *Secure your containers, clusters, and supply chain.*
 
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [Trivy](https://trivy.dev/) - All-in-one security scanner. Containers, filesystems, Git repos, Kubernetes, IaC, SBOM.
 - [Falco](https://falco.org/) - Runtime security for Kubernetes. Detect anomalous activity using eBPF/kernel module.
 - [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) - General-purpose policy engine. Rego language. Admission control, API auth.
